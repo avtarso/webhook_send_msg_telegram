@@ -7,9 +7,9 @@ from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 from urllib.error import URLError
 
-# BOT_TOKEN = os.environ["BOT_TOKEN"]
-# CHAT_ID = os.environ["CHAT_ID"]
-# WEBHOOK_SECRET = os.environ["WEBHOOK_SECRET"]
+BOT_TOKEN = os.environ["BOT_TOKEN"]
+CHAT_ID = os.environ["CHAT_ID"]
+WEBHOOK_SECRET = os.environ["WEBHOOK_SECRET"]
 
 PORT = int(os.environ.get("PORT", 8080))
 API = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
