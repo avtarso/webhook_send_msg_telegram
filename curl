@@ -1,0 +1,12 @@
+curl -X POST "http://localhost:8083/webhook/*****" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "payload": {
+      "form_name": "contact",
+      "data": {
+        "name": "Иван",
+        "email": "ivan@example.com",
+        "message": "Здравствуйте! Хочу заказать услугу."
+      }
+    }
+  }'
